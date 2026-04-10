@@ -1,0 +1,28 @@
+.dark-theme {
+  --background: #121212;
+}
+
+ion-card {
+  border-radius: 16px;
+}
+
+ion-item {
+  --background: #1e1e1e;
+  --color: #ffffff;
+  border-radius: 10px;
+}
+
+ion-input {
+  color: #ffffff;
+}
+
+.titulo {
+  color: #ffffff;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.subtitulo {
+  color: #bbbbbb;
+  font-size: 14px;
+}

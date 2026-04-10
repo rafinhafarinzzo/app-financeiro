@@ -1,0 +1,41 @@
+.dark-theme {
+  --background: #121212;
+}
+
+ion-card {
+  border-radius: 16px;
+}
+
+ion-item {
+  --background: #1e1e1e;
+  --color: #ffffff;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+ion-label h2, ion-label h3 {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+ion-label p {
+  color: #bbbbbb;
+  margin: 2px 0;
+}
+
+.valor {
+  color: #4cd964;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.mensagem {
+  color: #888;
+  font-size: 14px;
+  padding: 10px;
+}
+
+.vazio {
+  text-align: center;
+  color: #888;
+}
